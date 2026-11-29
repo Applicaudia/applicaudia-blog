@@ -7,9 +7,9 @@ tags: ["watchOS", "Apple Watch", "Xcode", "iOS", "CoreDevice", "developer experi
 
 # Two Hours to Turn On Developer Mode on an Apple Watch (And It Still Isn't Working)
 
-Today my first physical Apple Watch arrived so I could run on-device audio verification for our watchOS companion app. Two hours later, Developer Mode is toggled on. The watch has been unpaired, reset, re-paired to a dedicated test iPhone, rebooted twice, and unpaired from CoreDevice. Xcode still cannot keep a stable connection to it.
+Today my first physical Apple Watch arrived so I could run on-device audio verification for my watchOS companion app. Two hours later, Developer Mode is toggled on. The watch has been unpaired, reset, re-paired to a dedicated test iPhone, rebooted twice, and unpaired from CoreDevice. Xcode still cannot keep a stable connection to it.
 
-This is not a post with a tidy happy ending. It is a field report on how hostile Apple's watchOS developer onboarding gets when your hardware is one OS generation behind Xcode, plus the diagnostic commands that actually showed us what was happening.
+This is not a post with a tidy happy ending. It is a field report on how hostile Apple's watchOS developer onboarding gets when your hardware is one OS generation behind Xcode, plus the diagnostic commands that actually showed me what was happening.
 
 ## The setup
 
@@ -21,7 +21,7 @@ Nothing exotic here:
 | Phone | iPhone SE (`iPhone12,8`), iOS 27.2.1 | Wired via USB; Developer Mode already enabled |
 | Host | Mac Mini, Xcode 27.2 | Deployment target in project is `watchOS 10.0` |
 
-Every piece of this setup is supported. I intentionally bought a 2022 Watch SE so I could guarantee our strobe tuner performs smoothly on older hardware. I did not expect a four-year-old Apple Watch to already be past its watchOS update window.
+Every piece of this setup is supported. I intentionally bought a 2022 Watch SE so I could guarantee my strobe tuner performs smoothly on older hardware. I did not expect a four-year-old Apple Watch to already be past its watchOS update window.
 
 ## Trap 1: A toggle that hides instead of explaining itself
 
@@ -31,7 +31,7 @@ There is no greyed-out row. There is no status line saying *"Waiting for Xcode o
 
 ## Trap 2: Trust succeeds over Bluetooth, then CoreDevice dies silently over Wi-Fi
 
-Our Mac Mini is a wired CI runner. Ethernet (`en0`) was up, while Wi-Fi (`en1`) was turned off:
+My Mac Mini is a wired CI runner. Ethernet (`en0`) was up, while Wi-Fi (`en1`) was turned off:
 
 ```bash
 networksetup -getairportpower en1
@@ -50,7 +50,7 @@ Xcode 27 replaced **Window → Devices and Simulators** with **Device Hub**. For
 
 > "For devices running iOS 26 or watchOS 26 (or earlier) see WWDC 2022: Get to know Developer Mode"
 
-That talk also recommends `/usr/bin/devmodectl` for automating Developer Mode setup. We checked it on the Mac:
+That talk also recommends `/usr/bin/devmodectl` for automating Developer Mode setup. I checked it on the Mac:
 
 ```bash
 /usr/bin/devmodectl list
@@ -62,7 +62,7 @@ That talk also recommends `/usr/bin/devmodectl` for automating Developer Mode se
 
 ## Trap 4: Cached Settings and the double-confirmation reboot
 
-We turned Mac Wi-Fi on. Then I unpaired the watch from my first phone and reset it. After pairing it cleanly as a new watch to the dedicated iPhone SE, `Chris’s Apple Watch (26.6.1)` finally appeared in Device Hub with this message:
+I turned Mac Wi-Fi on, then unpaired the watch from my first phone and reset it. After pairing it cleanly as a new watch to the dedicated iPhone SE, `Chris’s Apple Watch (26.6.1)` finally appeared in Device Hub with this message:
 
 > Enable Developer Mode: To use Chris's Apple Watch for development, go to Settings > Privacy & Security > Developer Mode.
 
@@ -142,6 +142,6 @@ A few watch-side habits also saved time:
 
 ## Where this stands
 
-Two hours into unboxing a brand-new test watch, Developer Mode is enabled on the wrist and CocoaPods is synced. Xcode still has not run a single line of our code on the device.
+Two hours into unboxing a brand-new test watch, Developer Mode is enabled on the wrist and CocoaPods is synced. Xcode still has not run a single line of my code on the device.
 
-**Update:** We never did get Developer Mode working with Xcode on this watch. We ended up pushing builds to TestFlight to install and verify the app on hardware instead. Luckily there was not much left to debug once it was running on the wrist, but needing an App Store Connect round-trip just to test on a four-year-old Apple Watch is a sad state of affairs for Apple's local developer tooling.
+**Update:** I never did get Developer Mode working with Xcode on this watch. I ended up pushing builds to TestFlight to install and verify the app on hardware instead. Luckily there was not much left to debug once it was running on the wrist, but needing an App Store Connect round-trip just to test on a four-year-old Apple Watch is a sad state of affairs for Apple's local developer tooling.
