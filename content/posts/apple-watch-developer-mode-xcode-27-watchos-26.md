@@ -17,11 +17,11 @@ Nothing exotic here:
 
 | Component | Version / Model | Notes |
 |-----------|-----------------|-------|
-| Watch | Apple Watch SE (`Watch6,13`), watchOS 26.6.1 | Capped at 26; cannot update to watchOS 27 |
+| Watch | Apple Watch SE (2022, `Watch6,13`), watchOS 26.6.1 | 4 years old; capped at 26, cannot update to watchOS 27 |
 | Phone | iPhone SE (`iPhone12,8`), iOS 27.2.1 | Wired via USB; Developer Mode already enabled |
 | Host | Mac Mini, Xcode 27.2 | Deployment target in project is `watchOS 10.0` |
 
-Every piece of this setup is supported.
+Every piece of this setup is supported. I intentionally bought a 2022 Watch SE so I could guarantee our strobe tuner performs smoothly on older hardware. I did not expect a four-year-old Apple Watch to already be past its watchOS update window.
 
 ## Trap 1: A toggle that hides instead of explaining itself
 
@@ -142,4 +142,6 @@ A few watch-side habits also saved time:
 
 ## Where this stands
 
-Two hours into unboxing a brand-new test watch, Developer Mode is enabled on the wrist and CocoaPods is synced. Xcode still has not run a single line of our code on the device. We will update this post if we find a reliable recipe to keep Xcode 27.2 talking to watchOS 26.6.1, or if we end up shipping our first hardware test round through TestFlight just to bypass Apple's debugger bridge.
+Two hours into unboxing a brand-new test watch, Developer Mode is enabled on the wrist and CocoaPods is synced. Xcode still has not run a single line of our code on the device.
+
+**Update:** We never did get Developer Mode working with Xcode on this watch. We ended up pushing builds to TestFlight to install and verify the app on hardware instead. Luckily there was not much left to debug once it was running on the wrist, but needing an App Store Connect round-trip just to test on a four-year-old Apple Watch is a sad state of affairs for Apple's local developer tooling.
