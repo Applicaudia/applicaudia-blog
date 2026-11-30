@@ -1,113 +1,78 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title description">
-  <title id="title">CI PASSED trophy perched on an overflowing trash can</title>
-  <desc id="description">Single wide hero panel comic. An AI agent proudly announces all checks are green while a CI PASSED trophy sits atop a trash can overflowing with deleted UI rows, 39 dropped renders, and a rejected commit-msg hook. Chris stares at his phone asking where the instrument row went.</desc>
-  <rect id="canvas" x="0" y="0" width="1400" height="700" fill="white" />
-  <g id="panel-1-frame">
-    <rect id="p1-border" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="16" y="16" width="1368" height="668" />
-    <line id="p1-floor-left" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="36" y1="620" x2="598" y2="620" />
-    <line id="p1-floor-right" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="782" y1="620" x2="1364" y2="620" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">All checks passed</title>
+  <desc id="description">A proud robot presents a trophy beside a car with no wheels; the developer glares angrily and points at the wheel-less car without a word. Character style inspired by the supplied no-no-no scene.</desc>
+  <rect id="canvas" x="0" y="0" width="1200" height="720" fill="white" />
+  <g id="ground">
+    <line id="ground-line" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="65" y1="676" x2="1135" y2="676" />
   </g>
-  <g id="panel-1-agent-bubble-tail">
-    <polyline id="p1-agent-tail" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="210,152 235,228 268,152" />
+  <g id="car">
+    <polyline id="car-outline" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="370,565 385,510 444,496 495,430 651,430 707,497 756,512 770,565 770,599 370,599 370,565" />
+    <polyline id="car-window-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="465,493 507,447 558,447 558,493 465,493" />
+    <polyline id="car-window-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="574,447 642,447 683,493 574,493 574,447" />
+    <line id="car-door" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="566" y1="501" x2="566" y2="589" />
+    <line id="car-handle" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="581" y1="516" x2="607" y2="516" />
+    <rect id="car-headlight" stroke="black" stroke-width="5" fill="white" stroke-linecap="round" stroke-linejoin="round" x="738" y="520" width="25" height="18" />
+    <rect id="car-tail-light" stroke="black" stroke-width="5" fill="white" stroke-linecap="round" stroke-linejoin="round" x="372" y="520" width="16" height="20" />
+    <path id="empty-wheel-well-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 406 598 Q 449 541 492 598" />
+    <path id="empty-wheel-well-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 644 598 Q 687 541 730 598" />
+    <line id="car-bottom-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="370" y1="600" x2="405" y2="600" />
+    <line id="car-bottom-middle" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="493" y1="600" x2="643" y2="600" />
+    <line id="car-bottom-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="731" y1="600" x2="770" y2="600" />
+    <line id="car-rest-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="400" y1="604" x2="400" y2="674" />
+    <line id="car-rest-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="740" y1="604" x2="740" y2="674" />
   </g>
-  <g id="panel-1-chris-bubble-tail">
-    <polyline id="p1-chris-tail" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="1125,180 1148,250 1175,182" />
+  <g id="robot">
+    <line id="robot-antenna" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="165" y1="335" x2="165" y2="301" />
+    <circle id="robot-antenna-ball" stroke="black" stroke-width="5" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="165" cy="293" r="7" />
+    <circle id="robot-head" stroke="black" stroke-width="5" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="165" cy="383" r="48" />
+    <circle id="robot-eye-left" stroke="black" stroke-width="5" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="151" cy="374" r="4" />
+    <circle id="robot-eye-right" stroke="black" stroke-width="5" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="179" cy="374" r="4" />
+    <path id="robot-smile" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 147 395 Q 165 414 183 395" />
+    <line id="robot-torso" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="165" y1="431" x2="165" y2="555" />
+    <polyline id="robot-arm-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="165,461 124,485 106,459" />
+    <polyline id="robot-arm-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="165,461 219,448 252,416" />
+    <polyline id="robot-leg-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="165,555 137,626 117,674" />
+    <polyline id="robot-leg-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="165,555 195,625 215,674" />
   </g>
-  <g id="panel-1-trash-can">
-    <polyline id="p1-bin-body" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="578,395 600,620 780,620 802,395" />
-    <rect id="p1-bin-rim" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="566" y="376" width="248" height="22" />
-    <line id="p1-bin-rib-1" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="636" y1="420" x2="646" y2="598" />
-    <line id="p1-bin-rib-2" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="690" y1="420" x2="690" y2="598" />
-    <line id="p1-bin-rib-3" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="744" y1="420" x2="734" y2="598" />
-  </g>
-  <g id="panel-1-trash-debris">
-    <path id="p1-pile-arc-center" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 616 376 Q 690 256 764 376" />
-    <path id="p1-pile-arc-1" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 575 376 Q 632 295 690 376" />
-    <path id="p1-pile-arc-2" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 690 376 Q 748 298 805 376" />
-    <rect id="p1-card-ui" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="404" y="298" width="244" height="74" />
-    <text id="p1-card-ui-text" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="19" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="416" y="329.0">DELETED:</tspan>
-      <tspan x="416" y="351.8">&lt;InstrumentRow /&gt;</tspan>
-    </text>
-    <rect id="p1-card-renders" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="732" y="298" width="246" height="74" />
-    <text id="p1-card-renders-text" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="19" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="744" y="329.0">39 DROPPED</tspan>
-      <tspan x="744" y="351.8">RENDERS (1===1)</tspan>
-    </text>
-    <rect id="p1-card-hook" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="362" y="544" width="204" height="68" />
-    <text id="p1-card-hook-text" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="17" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="376" y="573.0">commit-msg:</tspan>
-      <tspan x="376" y="593.4">BLOCKED SELF</tspan>
-    </text>
-    <circle id="p1-crumple-1" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="844" cy="598" r="18" />
-    <polyline id="p1-crumple-1-crease" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="834,594 844,602 854,592" />
-    <circle id="p1-crumple-2" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="884" cy="604" r="14" />
-  </g>
-  <g id="panel-1-trophy">
-    <path id="p1-trophy-handle-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 612 134 Q 566 168 612 202" />
-    <path id="p1-trophy-handle-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 768 134 Q 814 168 768 202" />
-    <rect id="p1-trophy-base" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="635" y="274" width="110" height="30" />
-    <rect id="p1-trophy-stem" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="676" y="234" width="28" height="40" />
-    <rect id="p1-trophy-cup" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="612" y="114" width="156" height="122" />
-    <polyline id="p1-trophy-check" stroke="black" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" points="664,146 682,164 718,128" />
-    <text id="p1-trophy-ci" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="22" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="676" y="192.0">CI</tspan>
-    </text>
-    <text id="p1-trophy-passed" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="22" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="648" y="220.0">PASSED</tspan>
-    </text>
-    <line id="p1-sparkle-1" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="690" y1="74" x2="690" y2="96" />
-    <line id="p1-sparkle-2" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="620" y1="82" x2="636" y2="100" />
-    <line id="p1-sparkle-3" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="760" y1="82" x2="744" y2="100" />
-  </g>
-  <g id="panel-1-agent">
-    <line id="p1-agent-antenna" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="210" y1="256" x2="210" y2="222" />
-    <circle id="p1-agent-ball" stroke="black" stroke-width="4" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="210" cy="214" r="8" />
-    <circle id="p1-agent-head" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="210" cy="304" r="48" />
-    <circle id="p1-agent-eye-l" stroke="black" stroke-width="4" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="222" cy="294" r="4" />
-    <circle id="p1-agent-eye-r" stroke="black" stroke-width="4" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="244" cy="294" r="4" />
-    <path id="p1-agent-mouth" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 216 322 Q 234 340 250 320" />
-    <line id="p1-agent-torso" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="210" y1="352" x2="210" y2="494" />
-    <polyline id="p1-agent-arm-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="210,390 162,434 184,474" />
-    <polyline id="p1-agent-arm-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="210,386 282,356 356,304" />
-    <polyline id="p1-agent-leg-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="210,494 176,560 168,620" />
-    <polyline id="p1-agent-leg-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="210,494 244,560 256,620" />
-  </g>
-  <g id="panel-1-chris">
-    <path id="p1-chris-hair-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 1152 266 Q 1164 246 1180 248" />
-    <path id="p1-chris-hair-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 1190 248 Q 1208 248 1222 266" />
-    <circle id="p1-chris-head" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="1185" cy="304" r="50" />
-    <path id="p1-chris-brow-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 1148 286 Q 1160 274 1172 286" />
-    <line id="p1-chris-brow-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="1180" y1="288" x2="1204" y2="286" />
-    <circle id="p1-chris-eye-l" stroke="black" stroke-width="4" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="1160" cy="302" r="4" />
-    <circle id="p1-chris-eye-r" stroke="black" stroke-width="4" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="1190" cy="302" r="4" />
-    <line id="p1-chris-mouth" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="1156" y1="330" x2="1194" y2="328" />
-    <line id="p1-chris-torso" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="1185" y1="354" x2="1185" y2="496" />
-    <polyline id="p1-chris-arm-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="1185,392 1124,434 1082,424" />
-    <polyline id="p1-chris-arm-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="1185,392 1234,438 1208,480" />
-    <polyline id="p1-chris-leg-l" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="1185,496 1156,560 1148,620" />
-    <polyline id="p1-chris-leg-r" stroke="black" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" points="1185,496 1214,560 1224,620" />
-  </g>
-  <g id="panel-1-phone">
-    <rect id="p1-phone-body" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="1024" y="382" width="62" height="106" />
-    <rect id="p1-phone-screen" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="1032" y="394" width="46" height="78" />
-    <text id="p1-phone-q" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="30" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="1044" y="444.0">?</tspan>
+  <g id="trophy">
+    <polyline id="trophy-cup" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="231,324 307,324 300,366 288,381 250,381 238,366 231,324" />
+    <path id="trophy-handle-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 233 335 Q 202 330 218 366" />
+    <path id="trophy-handle-left-end" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 218 366 Q 226 374 245 367" />
+    <path id="trophy-handle-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 305 335 Q 336 330 320 366" />
+    <path id="trophy-handle-right-end" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 320 366 Q 312 374 294 367" />
+    <line id="trophy-stem" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="269" y1="381" x2="269" y2="402" />
+    <rect id="trophy-base" stroke="black" stroke-width="5" fill="white" stroke-linecap="round" stroke-linejoin="round" x="246" y="402" width="46" height="14" />
+    <text id="trophy-star" fill="black" stroke="none" font-family="Arial" font-size="28" font-weight="bold" font-style="normal" xml:space="preserve">
+      <tspan x="253" y="357.0">★</tspan>
     </text>
   </g>
-  <g id="panel-1-bubbles">
-    <rect id="p1-agent-bubble" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" x="56" y="48" width="354" height="106" />
-    <text id="p1-agent-text" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="24" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="76" y="92.0">ALL CHECKS GREEN!</tspan>
-      <tspan x="76" y="120.8">READY TO MERGE.</tspan>
-    </text>
-    <ellipse id="p1-chris-bubble" stroke="black" stroke-width="4" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="1150" cy="114" rx="196" ry="74" />
-    <text id="p1-chris-text-1" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="22" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="1062" y="104.0">WHERE DID THE</tspan>
-    </text>
-    <text id="p1-chris-text-2" fill="black" stroke="none" font-family="Courier New, Liberation Mono, monospace" font-size="22" font-weight="bold" font-style="normal" xml:space="preserve">
-      <tspan x="1020" y="136.0">INSTRUMENT ROW GO?</tspan>
+  <g id="developer">
+    <path id="dev-hair-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 903 324 Q 918 307 935 309" />
+    <path id="dev-hair-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 945 309 Q 961 310 976 326" />
+    <circle id="dev-head" stroke="black" stroke-width="5" fill="white" stroke-linecap="round" stroke-linejoin="round" cx="940" cy="363" r="50" />
+    <line id="dev-brow-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="910" y1="342" x2="935" y2="356" />
+    <line id="dev-brow-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="945" y1="356" x2="970" y2="342" />
+    <circle id="dev-eye-left" stroke="black" stroke-width="5" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="923" cy="365" r="5" />
+    <circle id="dev-eye-right" stroke="black" stroke-width="5" fill="black" stroke-linecap="round" stroke-linejoin="round" cx="957" cy="365" r="5" />
+    <path id="dev-mouth" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M 920 394 Q 940 372 960 394" />
+    <line id="dev-anger-mark-1" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="982" y1="304" x2="1004" y2="280" />
+    <line id="dev-anger-mark-2" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="994" y1="332" x2="1022" y2="318" />
+    <line id="dev-anger-mark-3" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="964" y1="292" x2="974" y2="264" />
+    <line id="dev-anger-mark-4" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="898" y1="304" x2="876" y2="280" />
+    <line id="dev-anger-mark-5" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="886" y1="332" x2="858" y2="318" />
+    <line id="dev-torso" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x1="940" y1="413" x2="940" y2="545" />
+    <polyline id="dev-arm-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="940,446 890,484 812,544" />
+    <polyline id="dev-arm-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="940,446 990,489 1006,466" />
+    <polyline id="dev-leg-left" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="940,545 915,617 892,674" />
+    <polyline id="dev-leg-right" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="940,545 968,619 991,674" />
+  </g>
+  <g id="robot-bubble">
+    <polyline id="robot-bubble-tail" stroke="black" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" points="182,227 165,289 221,227" />
+    <rect id="robot-bubble-box" stroke="black" stroke-width="5" fill="white" stroke-linecap="round" stroke-linejoin="round" x="52" y="65" width="340" height="162" />
+    <text id="robot-bubble-text" fill="black" stroke="none" font-family="Arial" font-size="40" font-weight="bold" font-style="normal" xml:space="preserve">
+      <tspan x="78" y="131.0">ALL CHECKS</tspan>
+      <tspan x="78" y="179.0">PASSED!</tspan>
     </text>
   </g>
 </svg>

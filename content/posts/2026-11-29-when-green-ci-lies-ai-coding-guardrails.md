@@ -7,7 +7,7 @@ tags: ["AI-assisted development", "CI", "guardrails", "engineering process", "te
 
 # AI Coding Guardrails: 3 Lessons From Passing Checks That Missed Bugs
 
-![Comic: a robot celebrates a passing check while a developer looks for missing controls](./guardrails-comic/ci-passed-trophy.svg)
+![Comic: a robot celebrates passing checks beside a car with no wheels](./guardrails-comic/ci-passed-trophy.svg)
 
 While building StroboPro with coding agents, my automated checks, known as CI, passed despite three defects in one week. Each failure taught me a practical way to make AI coding guardrails more useful.
 
