@@ -9,7 +9,10 @@ export { getAllPosts };
 
 export function renderPath(path: string): string {
   return renderToString(
-    <MemoryRouter initialEntries={[path]}>
+    // basename + basename-prefixed entries keep crawler-visible hrefs
+    // site-absolute (/blog/<slug>/) — matches the deployed path so static
+    // internal links resolve for crawlers.
+    <MemoryRouter basename="/blog" initialEntries={[`/blog${path}`]}>
       <AppRoutes />
     </MemoryRouter>,
   );
