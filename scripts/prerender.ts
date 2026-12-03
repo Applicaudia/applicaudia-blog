@@ -11,7 +11,7 @@
  * The hub keeps its template head (plus OG tags) and gets the rendered post
  * list in the root div. The client bundle hydrates the markup (src/main.tsx).
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { createServer } from 'vite';
 
@@ -132,6 +132,8 @@ try {
   };
 
   // Hub: keep template title/description/canonical, add OG tags, fill root div.
+  // hubDescription comes from the template's HTML-escaped attribute — use it
+  // verbatim (escaping again would double-escape & ' " in future copy).
   const hubDescription =
     template.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '';
   const hubHtml = injectOg(
@@ -141,7 +143,7 @@ try {
       '    <meta property="og:type" content="website">',
       `    <meta property="og:url" content="${BLOG_URL}">`,
       '    <meta property="og:title" content="Applicaudia Blog">',
-      `    <meta property="og:description" content="${escapeHtml(hubDescription)}">`,
+      `    <meta property="og:description" content="${hubDescription}">`,
     ].join('\n'),
   );
   writeFileSync(TEMPLATE, hubHtml);
@@ -195,6 +197,28 @@ try {
     console.log(`prerender: wrote dist/${post.slug}/index.html`);
     written += 1;
   }
+
+  // Copy raster images to their source paths: resolvePostImage emits
+  // /blog/content/posts/... URLs (same on client and SSR — no hydration
+  // mismatch), so those files must exist in dist. Vite build no longer
+  // bundles them (src/utils/markdown.ts keeps only the ?post md glob).
+  const IMAGE_RE = /\.(png|jpe?g|webp|gif|svg)$/i;
+  function copyPostImages(srcDir: string, outDir: string): number {
+    let n = 0;
+    for (const entry of readdirSync(srcDir, { withFileTypes: true })) {
+      const src = join(srcDir, entry.name);
+      if (entry.isDirectory()) {
+        n += copyPostImages(src, join(outDir, entry.name));
+      } else if (IMAGE_RE.test(entry.name)) {
+        mkdirSync(outDir, { recursive: true });
+        copyFileSync(src, join(outDir, entry.name));
+        n += 1;
+      }
+    }
+    return n;
+  }
+  const copied = copyPostImages(join(root, 'content', 'posts'), join(DIST, 'content', 'posts'));
+  console.log(`prerender: copied ${copied} post image file(s) to dist/content/posts/`);
 
   console.log(`prerender: done — hub + ${written} post page(s)`);
 } finally {

@@ -34,7 +34,13 @@ function parseFrontMatter(raw: string): { data: Record<string, unknown>; content
     if (arrMatch) {
       val = arrMatch[1]
         .split(',')
-        .map((s) => s.trim().replace(/^"|"$/g, ''))
+        // strip a surrounding single- or double-quote pair from each element
+        .map((s) => {
+          const t = s.trim();
+          return t.length > 1 && /^['"]/.test(t) && t[0] === t[t.length - 1]
+            ? t.slice(1, -1)
+            : t;
+        })
         .filter(Boolean);
     }
     data[key] = val;
@@ -49,15 +55,10 @@ const modules = import.meta.glob('/content/posts/**/*.md', {
   eager: true,
 }) as Record<string, string>;
 
-// Raster images referenced from post markdown. ?url gives the hashed asset
-// path Vite emits to dist/assets, so relative refs resolve at runtime.
-const imageModules = import.meta.glob(
-  '/content/posts/**/*.{png,jpg,jpeg,webp,gif,svg}',
-  { query: '?url', import: 'default', eager: true },
-) as Record<string, string>;
-
-// Resolve a markdown-relative image src (e.g. ./images/foo.png) inside the
-// post `slug` to its bundled asset URL. Absolute and data URLs pass through.
+// Raster images referenced from post markdown resolve to their SOURCE path
+// under /blog/content/posts/ — the prerender step copies those files into
+// dist verbatim (scripts/prerender.ts), so SSR HTML and the client bundle
+// produce the SAME URL (no hydration mismatch, no hashed-asset divergence).
 export function resolvePostImage(slug: string, src: string): string {
   if (/^(https?:)?\/\//i.test(src) || src.startsWith('data:')) return src;
   const dir = slug.includes('/') ? slug.slice(0, slug.lastIndexOf('/')) : '';
@@ -68,8 +69,7 @@ export function resolvePostImage(slug: string, src: string): string {
     if (part === '..') resolved.pop();
     else resolved.push(part);
   }
-  const key = `/content/posts/${resolved.join('/')}`;
-  return imageModules[key] ?? src;
+  return `/blog/content/posts/${resolved.join('/')}`;
 }
 
 function buildPost(path: string, raw: string): Post {

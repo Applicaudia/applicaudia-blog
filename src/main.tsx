@@ -4,19 +4,15 @@ import './index.css'
 import App from './App.tsx'
 
 const container = document.getElementById('root')!
+const app = (
+  <StrictMode>
+    <App />
+  </StrictMode>
+)
 
 if (container.hasChildNodes()) {
   // Prerendered prod page: attach to existing server-rendered markup.
-  hydrateRoot(
-    container,
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
+  hydrateRoot(container, app)
 } else {
-  createRoot(container).render(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
+  createRoot(container).render(app)
 }
