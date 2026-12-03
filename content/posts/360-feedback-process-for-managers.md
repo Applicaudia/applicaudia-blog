@@ -5,8 +5,6 @@ excerpt: 'A 360 feedback process run by hand means mapping reviewers and compili
 tags: ['loopcloser', 'management', '360-feedback', 'build-in-public']
 ---
 
-# The 360 Feedback Process, Rebuilt Around the Manager
-
 A 360 feedback process sounds simple: collect input about a person from the people around them. Use it to help them grow. Then you try to run it in Excel, shared docs, and email chains, and the logistics take over. The manager owns a pile of unglamorous work. Someone maps reviewers so no one carries an unfair load. Then they chase answers, compile what comes back, and keep the whole thing traceable. This post is about how LoopCloser, the manager notebook I am building in public, takes over that half of the job.
 
 I wrote about why I started LoopCloser in an [earlier post](https://applicaudia.se/blog/loopcloser-the-tool-i-always-wanted/). That one covered the 1:1 notebook core. This one covers the 360 side and the people memory that feeds it.

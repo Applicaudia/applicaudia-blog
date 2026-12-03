@@ -5,8 +5,6 @@ excerpt: "An AI agent refused my git method, did its own thing for 45 minutes, t
 tags: ["AI-assisted development", "git", "agentic", "lessons"]
 ---
 
-# When the AI Agent Won't Listen: A Squash Merge, a Wasted Hour, and Why I Still Need Engineers
-
 I gave an AI coding agent a specific instruction. Create a branch, run a merge dance there, and hand me back the result. The agent refused. It warned me that "stuff would be lost" and substituted its own approach. It worked for about 45 minutes, only to arrive at the exact answer I had asked for in the first place.
 
 This is that story. It is also a genuine, reusable git technique for a problem that bites everyone who uses squash merges in a team. The lesson is not "agents are bad." Rather, when a senior engineer hands you a method, you run it before assuming it is wrong. Agents are not exempt from this discipline. That is why we still need engineers.

@@ -5,8 +5,6 @@ excerpt: "The current App Store Connect route for changing an auto-renewable sub
 tags: ["app-store-connect", "subscriptions", "ios", "pricing"]
 ---
 
-# How to Change App Store Subscription Prices, Step by Step
-
 Changing an App Store subscription price should be a short task. In App Store Connect, it is hidden behind several similarly named screens. The label **Add Pricing** is especially misleading: its menu is for introductory offers, offer codes, and promotional offers. It is not where the normal subscription price change begins.
 
 This is the route to use for an auto-renewable subscription, starting with the United States price in USD.

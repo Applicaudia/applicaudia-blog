@@ -5,8 +5,6 @@ excerpt: "A case study of building the blog's build-time diagram renderer (merma
 tags: ["AI-assisted development", "agentic", "vite", "case-study"]
 ---
 
-# AI-Assisted Development: Shipping a Diagram Renderer with Agents
-
 I wanted this blog to render diagrams: mermaid, plantuml, and inline svg. Crucially, this had to happen without shipping diagram libraries to the browser. This case study explores how the feature was built using AI-assisted development. We look at where agents changed the outcome, and where they quietly failed until verified.
 
 The goal was concrete. A reader loads a post and sees a rendered diagram, while the page ships zero runtime rendering code. Therefore, every diagram converts to static svg at build time.

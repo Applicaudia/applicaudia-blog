@@ -5,8 +5,6 @@ excerpt: "Passing automated checks missed three real bugs in one week. Here is w
 tags: ["AI-assisted development", "CI", "guardrails", "engineering process", "testing"]
 ---
 
-# AI Coding Guardrails: 3 Lessons From Passing Checks That Missed Bugs
-
 ![Comic: a robot celebrates passing checks beside a car with no wheels](./guardrails-comic/ci-passed-trophy.svg)
 
 While building StroboPro with coding agents, my automated checks, known as CI, passed despite three defects in one week. Each failure taught me a practical way to make AI coding guardrails more useful.
@@ -39,4 +37,4 @@ Instead of trusting an upper limit alone, pair it with a lower bound. Check that
 
 In each case, a check passed without catching the defect I expected it to catch. Written rules gave way to defaults, unit tests missed a live screen, and a ceiling check hid missing work. With coding agents moving fast, strong AI coding guardrails need one extra habit: always prove that your passing check can still fail.
 
-**Related reading:** [When the AI Agent Won't Listen](/blog/ai-agent-wont-listen) and [AI Agents Create Tech Debt](/blog/2026-10-07-ai-agent-tech-debt-cleanup).
+**Related reading:** [When the AI Agent Won't Listen](/blog/ai-agent-wont-listen/) and [AI Agents Create Tech Debt](/blog/2026-10-07-ai-agent-tech-debt-cleanup/).

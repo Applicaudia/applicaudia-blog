@@ -54,3 +54,8 @@ jobs:
           chmod 600 id_ed25519
           sftp -o IdentityFile="./id_ed25519" -o "StrictHostKeyChecking=no" -b ./scripts/batchfile_sftp.txt cfg90a6nm_ssh@ssh.cfg90a6nm.service.one
           rm id_ed25519
+
+      - name: Submit URLs to IndexNow (Bing SEO)
+        if: (github.event_name == 'push' && (github.ref == 'refs/heads/devel' || github.ref == 'refs/heads/main')) || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: bun run scripts/submit_indexnow.mjs

@@ -5,8 +5,6 @@ excerpt: 'Sports practice scheduling becomes a fairness problem when one club sp
 tags: ['courtpuzzle', 'sports-clubs', 'scheduling', 'build-in-public']
 ---
 
-# Sports Practice Scheduling: Splitting Hall Hours Without the August Argument
-
 Every season, municipalities grant sports clubs an allocation of venue hours. The club then divides those hours between every team, coach, and age group. Sports practice scheduling at that point stops being a calendar problem and becomes a fairness problem. This post is about CourtPuzzle, the scheduling tool I built for that situation, and about the design choices that make the split defensible.
 
 CourtPuzzle is live at [courtpuzzle.com](https://courtpuzzle.com). I have been building and piloting it with a basketball club in Gothenburg. Every mechanism below exists in the app today, not on a roadmap.

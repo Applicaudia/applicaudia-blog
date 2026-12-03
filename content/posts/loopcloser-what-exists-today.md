@@ -5,9 +5,7 @@ excerpt: 'An honest inventory of LoopCloser one week into the build-in-public ru
 tags: ['build-in-public', 'loopcloser', 'management', 'shipaton']
 ---
 
-# Building LoopCloser, Part 2: What Exists Today
-
-Last week I wrote about [why I am building LoopCloser](/blog/loopcloser-the-tool-i-always-wanted). This post is the inventory. It covers what the app actually does today, two weeks before the public store launch.
+Last week I wrote about [why I am building LoopCloser](/blog/loopcloser-the-tool-i-always-wanted/). This post is the inventory. It covers what the app actually does today, two weeks before the public store launch.
 
 I will keep this honest, because the honest version is the most useful version. The app is in daily use by roughly one person: me. Everything below is tested by a manager motivated not to lose his notes.
 

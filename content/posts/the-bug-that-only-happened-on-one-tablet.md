@@ -5,8 +5,6 @@ excerpt: "My autocomplete worked on every device except one e-ink Android tablet
 tags: ["React Native", "Android", "debugging", "UI"]
 ---
 
-# The Bug That Only Happened on One Tablet
-
 I take notes in my 1:1s with an app I built for myself. It is called LoopCloser, a manager's notebook for one-on-ones and performance reviews. Yesterday a colleague watched me pull up his own discussion queue mid-meeting and had no idea it was my software. He also does not know what that software put me through the week before: a bug that reproduced on exactly one device out of everything we own, and an Android keyboard that lied about its own geometry. The rule I took away: never anchor floating UI to geometry the keyboard reports. Measure views you own, and anchor to those.
 
 ## The symptom

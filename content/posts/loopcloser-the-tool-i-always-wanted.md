@@ -5,8 +5,6 @@ excerpt: 'I'm an Engineering Manager and I desired to solve the main friction po
 tags: ['build-in-public', 'loopcloser', 'management', 'shipaton']
 ---
 
-# The Tool I Always Wanted as an Engineering Manager
-
 As an engineering manager in Gothenburg, Sweden, I found a lot of friction in standard tools for 1:1s, development plans, performance reviews, and 360 feedback. I am also a firm believer in humble, host leadership, and extreme ownership.
 
 So I am building a tool to track the loops I need to close with my team. It helps me coach people directly on their growth, strengths, and commitments. It also lets me carry kudos and feedback for teammates from one conversation directly into another.

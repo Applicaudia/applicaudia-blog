@@ -5,8 +5,6 @@ excerpt: "A paywall shipped three bugs that were all the same debt wearing diffe
 tags: ["AI-assisted development", "tech debt", "agentic", "lessons", "code review"]
 ---
 
-# AI Agents Create Tech Debt: Why Engineers Must Force the Cleanup
-
 Last week my paywall shipped three bugs at once. A literal `[object Object]` rendered at the bottom of the purchase screen after sign-in. A customer who signed in and received their legacy premium status immediately got the paywall thrown back in their face. And two different thank-you messages, each ending in a 🙏 emoji, rendered on top of each other.
 
 Three bugs, one root cause: months of AI-agent patches, each one locally correct, had built a purchasing flow where nobody owned the truth. That is the shape of AI-agent tech debt: no single bad decision, just accumulation. So instead of a fourth patch, I stopped the line: designed a real state machine, and built review gates the work had to survive. This is that story, and the lesson in it is blunt: agents will happily layer slop on slop forever. You, the engineer, have to take charge and force the cleanup.
