@@ -24,7 +24,7 @@ for (const f of files) {
     continue;
   }
   urls.push({
-    loc: `${BASE}/${f.replace(/\.md$/, '')}`,
+    loc: `${BASE}/${f.replace(/\.md$/, '')}/`,
     lastmod: m[1],
   });
 }

@@ -26,6 +26,7 @@ export default function BlogPost({ post }: BlogPostProps) {
               year: 'numeric',
               month: 'long',
               day: 'numeric',
+              timeZone: 'UTC',
             })}
           </time>
           {post.tags.length > 0 && (
