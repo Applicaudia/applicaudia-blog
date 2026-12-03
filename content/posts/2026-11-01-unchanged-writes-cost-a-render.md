@@ -5,8 +5,6 @@ excerpt: "Our tuner ran at 31 fps on a 2018 Android phone while iOS sat smooth. 
 tags: ["React Native", "Reanimated", "performance", "Skia", "jank", "profiling", "AI-assisted development"]
 ---
 
-# The Write That Changed Nothing: Debugging Jank in a React Native Strobe Tuner
-
 StroboPro is a strobe tuner: its whole product promise is a display that moves *smoothly*, because the harmonic rings on screen are literally visualizing phase drift in real time. On modern iPhones it runs beautifully. On a Huawei P20 Pro — a 2018 mid-range Android we keep around precisely because it's slow — the display stuttered, the audio polling loop blew out to 83 ms, and the GPU frame time p50 sat at 44 ms. Thirty-one frames per second, on the device that most needed the app to feel precise.
 
 The fix ended up being two small gates. But the *why* is the interesting part, because it inverts an assumption most React developers carry around without noticing: that writing an unchanged value is a no-op. In the Reanimated + React Native Skia stack, it is not a no-op. It is a render command in disguise. This post is the full anatomy of that mistake — ours and the framework's — plus the regression guards we built so it never comes back.

@@ -5,8 +5,6 @@ excerpt: "Our self-hosted macOS CI runner stopped signing apps after a routine r
 tags: ["macOS", "CI/CD", "GitHub Actions", "codesigning", "self-hosted runners"]
 ---
 
-# errSecInternalComponent After a Reboot: macOS Now Unlocks Keychains Per Session
-
 Our self-hosted macOS CI runner stopped signing builds after a reboot. Every fix we knew was already in place. We lost a day to this. The failure looked like a corrupted keychain, a revoked certificate, a stolen signing identity, and an Apple-side outage at various points. It was none of those. The rule that changed underneath us: **keychain unlock state now applies to the securityd session that performed the unlock, not to the machine.**
 
 ## The symptom

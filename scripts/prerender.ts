@@ -60,6 +60,14 @@ function toJsonLd(obj: unknown): string {
     .replace(/>/g, '\\u003e');
 }
 
+/** Cap a meta description at 155 chars, trimming back to the last word boundary. */
+function capDescription(s: string): string {
+  if (s.length <= 155) return s;
+  const cut = s.slice(0, 155);
+  const lastSpace = cut.lastIndexOf(' ');
+  return (lastSpace > 0 ? cut.slice(0, lastSpace) : cut).trimEnd();
+}
+
 /** Meta description fallback: first ~150 chars of content, markdown stripped. */
 function fallbackDescription(content: string): string {
   const stripped = content
@@ -147,8 +155,9 @@ try {
     }
 
     const canonical = `${BLOG_URL}${post.slug}/`;
-    const description = post.excerpt || fallbackDescription(post.content);
-    const title = `${post.title} | Applicaudia Blog`;
+    const description = capDescription(post.excerpt || fallbackDescription(post.content));
+    const withSuffix = `${post.title} | Applicaudia Blog`;
+    const title = withSuffix.length <= 65 ? withSuffix : post.title;
 
     let page = template;
     page = replaceTitle(page, title);

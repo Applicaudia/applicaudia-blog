@@ -5,8 +5,6 @@ excerpt: "An intermittent 'Authentication credentials are missing or invalid' fa
 tags: ["ci", "fastlane", "app-store-connect", "self-hosted-runner"]
 ---
 
-# Fastlane 401 Errors From App Store Connect? Check the Runner Clock
-
 Every iOS release ships from a self-hosted Mac runner. One morning the tag build failed in the **Build iOS app** step with a message that looks like a credential problem:
 
 ```

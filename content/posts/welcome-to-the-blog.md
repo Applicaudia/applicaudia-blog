@@ -5,8 +5,6 @@ excerpt: "I am building StroboPro, Courtpuzzle, LoopCloser, Ballercast, Zooked a
 tags: ["announcement", "welcome"]
 ---
 
-# Welcome to the Applicaudia Blog
-
 I build software, and this blog is where I write about how it works.
 
 Applicaudia began as a consulting practice. Today, however, it is an independent app studio. I design and ship mobile apps, web apps, and tools for audio engineering, sports management, and party games.

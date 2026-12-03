@@ -5,8 +5,6 @@ excerpt: "Freeform notebooks excel at general notes but fray when managing peopl
 tags: ["LoopCloser", "management", "leadership", "onenote", "notion", "productivity"]
 ---
 
-# The Broken OneNote 1:1 Workflow and How to Fix It
-
 General-purpose notebook software like Microsoft OneNote and Notion excels at capturing open-ended thoughts. They provide infinite canvases and flexible section hierarchies. For project specifications and meeting minutes, a freeform notebook is hard to beat.
 
 Managing people conversations introduces a different data structure: relationships over time. A team member is not a static document. They represent an ongoing conversation spanning check-ins, performance reviews, and career development goals.

@@ -5,8 +5,6 @@ excerpt: 'Running 360 reviews by hand took me days of planning with AI help, and
 tags: ['loopcloser', 'management', '360-feedback', 'performance-reviews']
 ---
 
-# The Administrative Pain of Running 360 Reviews (and How I Fixed It)
-
 Every year I run 360 reviews for my team. I'm an engineering manager. My team is a mix of employees and contractors ("consultants" in Sweden). I wanted role-specific feedback, a balanced reviewer load, and results anonymized while still carrying real quotes I could use in performance conversations. So I planned the whole thing with AI assistance. It still took me days. And I still got it wrong. Some of the feedback request emails never left my drafts folder, and it took me a month to notice.
 
 This post is the breakdown of what a hand-run 360 cycle actually demands from a manager. Not the theory of 360 feedback, the logistics. Because in practice, the logistics are the job.

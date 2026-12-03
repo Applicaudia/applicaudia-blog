@@ -5,8 +5,6 @@ excerpt: "Demonstrates mermaid, plantuml, draw.io, and SVG rendering build-time.
 tags: ["demo", "diagrams"]
 ---
 
-# Diagram Rendering Demo
-
 Tests all four build-time diagram converters.
 
 ## Mermaid (inline fence)

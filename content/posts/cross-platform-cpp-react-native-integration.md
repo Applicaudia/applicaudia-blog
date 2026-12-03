@@ -5,7 +5,7 @@ excerpt: 'How a single developer maintains native iOS, Android, and web apps by 
 tags: ['architecture', 'cross-platform', 'C++', 'React Native', 'code-sharing', 'DRY']
 ---
 
-# Cross-Platform C++ React Native Integration for Solo Developers
+## Cross-Platform C++ React Native Integration for Solo Developers
 
 Building native apps for iOS, Android, and web as a solo developer sounds difficult, especially as a solo developer. I've managed to ship multiple apps that run on iOS, Android, and Web while maintaining a single codebase that one person can handle.
 

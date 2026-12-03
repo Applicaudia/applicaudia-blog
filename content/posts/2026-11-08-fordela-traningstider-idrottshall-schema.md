@@ -5,8 +5,6 @@ excerpt: 'Hur idrottsföreningar fördelar kommunala halltider rättvist utan du
 tags: ['courtpuzzle', 'idrottsforening', 'traningstider', 'lokalbokning', 'schemalaggning']
 ---
 
-# Fördela träningstider i idrottshall utan schemakaos
-
 Varje år i maj och augusti upprepas samma procedur i Sveriges idrottsföreningar. Kommunen skickar ut beslutet om säsongens halltilldelning. Föreningen får ett underlag med beviljade tider utspridda över idrottshallar och skolgympasalar i stadsdelen.
 
 Sedan börjar det verkliga arbetet: att fördela dessa tider mellan föreningens alla barn-, ungdoms- och seniorlag utan att ledare tvingas sluta på grund av tidsbrist eller att två lag dyker upp i samma hall samtidigt.

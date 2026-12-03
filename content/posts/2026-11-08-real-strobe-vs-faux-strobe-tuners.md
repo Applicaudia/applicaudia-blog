@@ -5,8 +5,6 @@ excerpt: "Digital tuners often draw spinning wheels without true strobe analysis
 tags: ["audio", "strobopro", "fakepiano", "dsp", "tuning", "acoustics"]
 ---
 
-# Real Strobe Tuners vs Visualizers: Inharmonic Tone Test
-
 A vintage mechanical strobe tuner operates by direct optical modulation rather than calculating an averaged pitch number. Light from a neon lamp flashes at the frequency of the incoming audio signal, illuminating concentric pattern rings printed on a motor-driven spinning disc. When an incoming harmonic matches the rotational speed of a ring, stroboscopic persistence makes that pattern appear motionless to the human eye.
 
 Because physical sound waves contain multiple harmonics, each concentric pattern on a mechanical disc responds to its own harmonic frequency. When the fundamental note is in tune, the fundamental ring stops. If the second harmonic is slightly sharp due to physical string stiffness, that second ring continues to drift clockwise while the fundamental ring remains stationary.

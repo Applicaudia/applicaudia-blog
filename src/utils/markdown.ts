@@ -24,8 +24,8 @@ function parseFrontMatter(raw: string): { data: Record<string, unknown>; content
     const key = m[1];
     let val: unknown = m[2].trim();
 
-    // Strip surrounding quotes
-    if (typeof val === 'string' && /^".*"$/.test(val)) {
+    // Strip surrounding quotes (matched single or double pair)
+    if (typeof val === 'string' && /^(['"]).*\1$/.test(val)) {
       val = val.slice(1, -1);
     }
 

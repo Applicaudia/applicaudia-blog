@@ -5,8 +5,6 @@ excerpt: "An Apple Watch SE on watchOS 26.6.1 paired to iOS 27.2.1 with Xcode 27
 tags: ["watchOS", "Apple Watch", "Xcode", "iOS", "CoreDevice", "developer experience"]
 ---
 
-# Two Hours to Turn On Developer Mode on an Apple Watch (And It Still Isn't Working)
-
 Today my first physical Apple Watch arrived so I could run on-device audio verification for my watchOS companion app. Two hours later, Developer Mode is toggled on. The watch has been unpaired, reset, re-paired to a dedicated test iPhone, rebooted twice, and unpaired from CoreDevice. Xcode still cannot keep a stable connection to it.
 
 This is not a post with a tidy happy ending. It is a field report on how hostile Apple's watchOS developer onboarding gets when your hardware is one OS generation behind Xcode, plus the diagnostic commands that actually showed me what was happening.
