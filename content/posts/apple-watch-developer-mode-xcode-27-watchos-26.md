@@ -1,7 +1,7 @@
 ---
-title: "Two Hours to Turn On Developer Mode on an Apple Watch (And It Still Isn't Working)"
+title: "Apple Watch Developer Mode on watchOS 26: How to Turn It On"
 date: "2026-11-28"
-excerpt: "An Apple Watch SE on watchOS 26.6.1 paired to iOS 27.2.1 with Xcode 27.2 on a Mac Mini. Two hours of hidden toggles, silent Wi-Fi requirements, a double-confirmation reboot trap, and a CoreDevice pairing loop with no running build."
+excerpt: "An Apple Watch SE on watchOS 26 paired to an iPhone: where the Developer Mode toggle hides, and the CoreDevice pairing loop Xcode 27 never explains."
 tags: ["watchOS", "Apple Watch", "Xcode", "iOS", "CoreDevice", "developer experience"]
 ---
 
