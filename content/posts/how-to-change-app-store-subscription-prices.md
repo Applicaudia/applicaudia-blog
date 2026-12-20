@@ -1,7 +1,7 @@
 ---
-title: "How to Change App Store Subscription Prices, Step by Step"
+title: "How to Change App Store Connect Subscription Prices"
 date: "2026-09-19"
-excerpt: "The current App Store Connect route for changing an auto-renewable subscription price, including the misleading Add Pricing menu."
+excerpt: "Step by step: change an auto-renewable subscription price in App Store Connect, and why the Add Pricing menu is the wrong place to do it."
 tags: ["app-store-connect", "subscriptions", "ios", "pricing"]
 ---
 
